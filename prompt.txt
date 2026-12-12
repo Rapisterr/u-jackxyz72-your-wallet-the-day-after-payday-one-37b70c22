@@ -1,0 +1,9 @@
+Build one make.fun entry for "Your Wallet the Day After Payday: One Honest Line".
+Write ONE line, at most 200 characters: what your wallet would honestly say
+the day after payday, in the wallet's own voice, naming the exact purchase,
+bill, or promise that emptied it.
+A specific amount, place, or purchase beats a generic money joke.
+main.py must write the line to /output/entry.txt (UTF-8, 1-200 chars)
+and print it. No other file I/O. Deterministic, byte-identical runs.
+GitHub-backed entry: public repo with About, topics, and linked make.fun
+badges in the README. Build and commit locally, push, verify; do not submit.
